@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>idk</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background: #14110e;
+        color: #000000;
+        font-family: serif;
+        cursor: url('assets/cursor.png'), auto;
+      }
+
+      .hero-section {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        overflow: hidden;
+        cursor: url('assets/pointer.png'), crosshair;
+      }
+
+      .behind-cheese {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        display: flex;
+        flex-direction: column;
+        background: linear-gradient(#3ad1ff, #389fff);
+      }
+
+      .behind-cheese img {
+        width: 80%;
+        height: 800px;
+        margin: 0 auto;
+      }
+
+      .behind-cheese p {
+        left: 0;
+        transform: translate(12%, -60%);
+        font-size: 22px;
+      }
+
+      #canvas-container {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+      }
+
+      .lol {
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .lol img {
+        width: 200px;
+      }
+
+      .left-black-thing {
+        position: fixed;
+        left: 0;
+        width: 10%;
+        height: 100vh;
+        background-color: #14110e;
+        z-index: 100;
+      }
+
+      .right-black-thing {
+        position: fixed;
+        right: 0;
+        width: 10%;
+        height: 100vh;
+        background-color: #14110e;
+        z-index: 100;
+      }
+
+      .grass {
+        background-image: url('assets/grass.png');
+        height: 100vh;
+        transform: translateY(-2%);
+        background-size: 500px;
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <div class="left-black-thing"></div>
+    <div class="right-black-thing"></div>
+
+    <div class="hero-section">
+      <div class="behind-cheese">
+        <img src="assets/cooltext521715485283866.gif">
+        <p>you ship <b>fps game</b>, <br>.....we ship <b>cool ass mousepad <br>(with ur game characters on it)</b></p>
+      </div>
+      <div id="canvas-container"></div>
+      <div class="lol">
+        <img src="assets/IMG_0871.png">
+      </div>
+    </div>
+
+    <div class="grass"></div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
